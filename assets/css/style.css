@@ -1,0 +1,47 @@
+/* Reset and global styles */
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    direction: rtl;
+    background-color: #f8f9fa;
+}
+
+/* Header */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    background-color: #fff;
+}
+
+section:nth-child(even) {
+    background-color: #f1f1f1;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
